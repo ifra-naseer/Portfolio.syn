@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Neon Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #140152, #22007c, #0f0c29);
+      color: white;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #ff4ecd, #7c3aed, #4f46e5);
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      background: rgba(17, 24, 39, 0.85);
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      list-style: none;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ff66c4;
+    }
+
+    section {
+      padding: 70px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 40px;
+      color: #ff66c4;
+    }
+
+    .about {
+      text-align: center;
+      font-size: 1.1rem;
+      max-width: 800px;
+      margin: auto;
+      color: #cbd5e1;
+    }
+
+    .skills-container,
+    .projects-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 25px;
+      border-radius: 15px;
+      transition: all 0.4s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.03) rotate(-1deg);
+      transform: translateY(-8px);
+      box-shadow: 0 12px 25px rgba(255, 78, 205, 0.35);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #c084fc;
+    }
+
+    .card p {
+      color: #cbd5e1;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      margin-bottom: 15px;
+      color: #cbd5e1;
+    }
+
+    .btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #ff4ecd, #7c3aed);
+      color: black;
+      padding: 12px 25px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s ease, transform 0.3s ease;
+    }
+
+    .btn:hover {
+      background: linear-gradient(135deg, #ff66c4, #8b5cf6);
+      transform: scale(1.08) rotate(-1deg);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111827;
+      color: #94a3b8;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      nav ul {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+      }
+
+      .section-title {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Ifra Portfolio</h1>
+    <p>Creative Designer | Frontend Developer | Creative Thinker</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p class="about">
+      I am a passionate creator who loves designing modern websites and learning new technologies. I enjoy building clean digital experiences with stylish and responsive layouts.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills-container">
+      <div class="card">
+        <h3>HTML</h3>
+        <p>Building clean and structured web pages.</p>
+      </div>
+
+      <div class="card">
+        <h3>CSS</h3>
+        <p>Designing responsive and modern interfaces.</p>
+      </div>
+
+      <div class="card">
+        <h3>Communication</h3>
+        <p>Strong teamwork and interaction abilities.</p>
+      </div>
+
+      <div class="card">
+        <h3>Problem Solving</h3>
+        <p>Finding creative solutions to challenges.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects-container">
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>A modern personal portfolio design using HTML and CSS.</p>
+      </div>
+
+      <div class="card">
+        <h3>Study Planner</h3>
+        <p>A productivity layout designed for exam preparation.</p>
+      </div>
+
+      <div class="card">
+        <h3>Medical Notes App</h3>
+        <p>A sleek UI concept focused on productivity and organization.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Contact</h2>
+
+    <div class="contact">
+      <p>Email: ifra@example.com</p>
+      <p>Location: Rawalpindi, Pakistan</p>
+
+      <a href="#" class="btn">Get In Touch</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Ifra Portfolio | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
